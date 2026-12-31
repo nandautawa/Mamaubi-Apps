@@ -54,7 +54,7 @@ export function BatchReservation() {
               <div>
                 <dt className="font-semibold text-[var(--color-plum)]">Lokasi</dt>
                 <dd className="text-[var(--color-ink-muted)]">
-                  Perumahan Bekasi Timur Regency 7, Bromelia Blok B7 No. 7, Kab. Bekasi
+                  Perumahan Bekasi Timur Regency Citrine C6/11, Kota Bekasi
                 </dd>
               </div>
             </div>
@@ -80,7 +80,7 @@ export function BatchReservation() {
               <div>
                 <dt className="font-semibold text-[var(--color-plum)]">WhatsApp</dt>
                 <dd className="tabular-nums text-[var(--color-ink-muted)]">
-                  0812-6121-9794
+                  0811-9964-100
                 </dd>
               </div>
             </div>
