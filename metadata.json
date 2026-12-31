@@ -1,0 +1,8 @@
+{
+  "name": "Mamaubi — Sweet Potato Shop",
+  "description": "Playful artisan sweet potato shop showcasing slow-roasted honey ube, crème brûlée potatoes, crispy fries, and interactive flavor matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
